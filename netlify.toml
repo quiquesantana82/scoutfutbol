@@ -1,0 +1,5 @@
+# Vista previa para WhatsApp/redes del perfil de un director técnico
+[[redirects]]
+  from = "/tecnico/*"
+  to = "/.netlify/functions/tecnico?id=:splat"
+  status = 200
